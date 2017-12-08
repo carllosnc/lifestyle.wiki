@@ -14,7 +14,7 @@ import Alert from 'components/alert/alert'
 ```
 
 ## Properties
-```type = @string``` - Specify the alert type
+```type = @string``` - specify the alert type
 
 Possible values:
 
