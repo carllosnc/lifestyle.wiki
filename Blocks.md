@@ -13,6 +13,6 @@ import Block from 'components/block/block'
 ```
 
 ## Properties
-```title = @string``` - Define de block title
+```title = @string``` - define de block title
 
 ```children``` - define the block content
