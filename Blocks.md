@@ -1,11 +1,11 @@
 Block is a fundamental component to structure the pages. they serve mainly to organize the content inside a page.
 
-**import:**
+**Import:**
 ```js
 import Block from 'components/block/block'
 ```
 
-**usage:**
+**Usage:**
 ```jsx
 <Block title='first block'> block content ... </Block>
 <Block title='second block'> block content ... </Block>
