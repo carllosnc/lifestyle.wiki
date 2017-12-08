@@ -19,7 +19,7 @@ import {CodeBlock, CodeLine} from 'components/code/code'
 ```
 ## CodeBlock properties
 
-```title = @string``` - Define the CodeBlock title
+```title = @string``` - define the CodeBlock title
 
 ```children = @javascript-template-string``` - define the CodeBlock content
 
