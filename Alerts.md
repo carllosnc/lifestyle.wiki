@@ -1,4 +1,4 @@
-Alert is a simple component to notify the user about a specific issue
+Alert is a simple component to notify the user about a specific issue.
 
 **Import:**
 ```js
