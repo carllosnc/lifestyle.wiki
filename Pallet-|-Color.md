@@ -1,6 +1,6 @@
 The Color component useful to document the hexadecimal keys and color variables, the Pallet component serve to organize and group Color components.
 
-**import:**
+**Import:**
 ```js
 import {Pallet, Color} from 'components/color/color'
 ```
