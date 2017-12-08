@@ -1,4 +1,4 @@
-The Color component is util to document the hexadecimal keys and color variables, the Pallet component serve to organize and group Color components.
+The Color component useful to document the hexadecimal keys and color variables, the Pallet component serve to organize and group Color components.
 
 **import:**
 ```js
@@ -22,6 +22,6 @@ import {Pallet, Color} from 'components/color/color'
 ```children='@Color'``` - organize the Color components
 
 ## Color properties
-```name='@hexcode'``` - define the hexidecial color that appear in Color component.
+```name='@hexcode'``` - define the hexadecimal color that will appear in Color component.
 
 ```var='@string'``` - define the variable name to a specific color.
