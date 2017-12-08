@@ -17,11 +17,11 @@ import {Pallet, Color} from 'components/color/color'
 ```
 
 ## Pallet properties
-```title='@string'``` - define the pallet title
+```title = @string``` - define the pallet title
 
-```children='@Color'``` - organize the Color components
+```children = @Color``` - organize the Color components
 
 ## Color properties
-```name='@hexcode'``` - define the hexadecimal color that will appear in Color component.
+```name = @hexcode``` - define the hexadecimal color that will appear in Color component.
 
-```var='@string'``` - define the variable name to a specific color.
+```var = @string``` - define the variable name to a specific color.
