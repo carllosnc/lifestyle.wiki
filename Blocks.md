@@ -1,4 +1,4 @@
-Block is a fundamental component to structure the pages. they serve mainly to organize the content inside a page.
+Block is a fundamental component to structure the pages, they serve mainly to organize the content inside a page.
 
 **Import:**
 ```js
